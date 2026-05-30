@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gymDark: #0B0C10;   /* Pure obsidian background */
+  --color-gymGray: #121212;   /* Primary dark section gray */
+  --color-gymCard: #1C1F22;   /* Card element containers */
+  --color-gymCrimson: #D32F2F;/* Brand athletic red */
+  --color-gymAccentHover: #B71C1C; /* Hover state red */
+  --color-zinc-850: #1e2022;
+  --color-zinc-650: #4b4e52;
+
+  --font-heading: "Outfit", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* Custom base styles */
+@layer base {
+  body {
+    background-color: var(--color-gymDark);
+    color: #ffffff;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+}
+
+/* Custom interactive utility class */
+@utility focus-ring {
+  &:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--color-gymCrimson);
+    border-color: transparent;
+  }
+}
+
+/* Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0C10;
+}
+::-webkit-scrollbar-thumb {
+  background: #1C1F22;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D32F2F;
+}
